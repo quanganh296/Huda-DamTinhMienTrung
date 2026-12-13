@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>HudaGoldenWind</AssemblyName>
+    <RootNamespace>HudaGoldenWind</RootNamespace>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Version>1.0.0</Version>
+    <Product>Huda x JoJo: Golden Wind 24H Player</Product>
+    <Company>Huda Dam Tinh Mien Trung</Company>
+    <Description>Huda Beer x JoJo's Bizarre Adventure: Golden Wind 24-Hour YouTube Loop Desktop App</Description>
+    <!-- Single-file managed bundle with WebView2Loader.dll beside exe -> ZERO extraction to C:\Temp! -->
+    <PublishSingleFile>true</PublishSingleFile>
+    <SelfContained>false</SelfContained>
+    <IncludeNativeLibrariesForSelfExtract>false</IncludeNativeLibrariesForSelfExtract>
+    <IncludeAllContentForSelfExtract>false</IncludeAllContentForSelfExtract>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3179.45" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\index.html" LogicalName="HudaGoldenWind.Assets.index.html" />
+    <EmbeddedResource Include="Assets\app.ico" LogicalName="HudaGoldenWind.Assets.app.ico" />
+  </ItemGroup>
+
+</Project>

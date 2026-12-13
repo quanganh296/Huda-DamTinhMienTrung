@@ -1,0 +1,16 @@
+# Build & temporary directories (all kept strictly on Drive D:)
+.build_tmp/
+.build_nuget/
+.build_home/
+.runtime_data/
+src/**/bin/
+src/**/obj/
+
+# Local runtime files
+WebView2Data/
+Temp/
+huda_settings.json
+*.log
+*.user
+*.suo
+.vs/
